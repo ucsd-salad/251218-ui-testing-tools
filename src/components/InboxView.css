@@ -1,0 +1,8 @@
+.inbox-view {
+  min-height: 100%;
+  background: #f9fafb;
+}
+
+.inbox-view__content {
+  padding: 16px;
+}

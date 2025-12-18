@@ -1,0 +1,139 @@
+.request-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.request-card:last-child {
+  margin-bottom: 0;
+}
+
+.request-card--approved {
+  border-left: 4px solid #10b981;
+}
+
+.request-card--rejected {
+  border-left: 4px solid #ef4444;
+}
+
+.request-card--pending {
+  border-left: 4px solid #f59e0b;
+}
+
+.request-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.request-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.request-card__priority {
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.request-card__priority--low {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.request-card__priority--medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.request-card__priority--high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.request-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.request-card__separator {
+  color: #d1d5db;
+}
+
+.request-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.request-card__status {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-transform: capitalize;
+}
+
+.request-card__status--pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.request-card__status--approved {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.request-card__status--rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.request-card__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.request-card__button {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.request-card__button--approve {
+  background: #10b981;
+  color: white;
+}
+
+.request-card__button--approve:hover {
+  background: #059669;
+}
+
+.request-card__button--reject {
+  background: #ef4444;
+  color: white;
+}
+
+.request-card__button--reject:hover {
+  background: #dc2626;
+}
